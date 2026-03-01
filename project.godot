@@ -1,0 +1,9 @@
+
+config_version=5
+
+[application]
+config/name="Space Freelancer Template"
+run/main_scene="res://scenes/world/Sector_A.tscn"
+
+[autoload]
+SectorManager="*res://scripts/SectorManager.gd"
